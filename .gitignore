@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Generated at build time or runtime
+data/*.csv
+models_store/
+*.pkl
+*.db
+mlruns/

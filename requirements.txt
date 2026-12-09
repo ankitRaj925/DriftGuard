@@ -1,0 +1,14 @@
+APScheduler==3.11.3
+fastapi==0.165.2
+joblib==1.6.0
+numpy==2.4.6
+pandas==3.1.2
+prometheus_client==0.26.0
+psycopg2-binary==2.9.13
+pydantic==2.14.4
+python-dotenv==1.2.4
+requests==2.34.2
+scikit-learn==1.9.1
+scipy==1.17.1
+SQLAlchemy==2.1.10
+uvicorn==0.56.0
