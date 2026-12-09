@@ -13,9 +13,9 @@
 ![Grafana](https://img.shields.io/badge/Grafana-Dashboard-3B1D8F?style=for-the-badge&logo=grafana&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-0E7490?style=for-the-badge&logo=docker&logoColor=white)
 
-[![CI](https://img.shields.io/github/actions/workflow/status/ankitRaj925/driftguard/ci.yml?branch=main&style=flat-square&label=CI&color=0E7490&labelColor=0B1026)](https://github.com/ankitRaj925/driftguard/actions)
+[![CI](https://img.shields.io/github/actions/workflow/status/ankitRaj925/DriftGuard/ci.yml?branch=main&style=flat-square&label=CI&color=0E7490&labelColor=0B1026)](https://github.com/ankitRaj925/DriftGuard/actions)
 ![Tests](https://img.shields.io/badge/tests-10_passing-22D3EE?style=flat-square&labelColor=0B1026)
-![Last commit](https://img.shields.io/github/last-commit/ankitRaj925/driftguard?style=flat-square&color=7C3AED&labelColor=0B1026)
+![Last commit](https://img.shields.io/github/last-commit/ankitRaj925/DriftGuard?style=flat-square&color=7C3AED&labelColor=0B1026)
 ![License](https://img.shields.io/badge/license-MIT-FB7185?style=flat-square&labelColor=0B1026)
 
 <br/>
@@ -263,8 +263,8 @@ A new drift episode inside the **cooldown window** sends no ALERT.
 **Requirements:** Docker Desktop, and Python 3.11 (only for the simulator).
 
 ```bash
-git clone https://github.com/ankitRaj925/driftguard.git
-cd driftguard
+git clone https://github.com/ankitRaj925/DriftGuard.git
+cd DriftGuard
 cp .env.example .env        # optionally add Telegram token and chat id
 docker compose up --build -d
 ```
