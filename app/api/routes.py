@@ -9,15 +9,14 @@ from app.config import MODEL_VERSION
 from app.db.database import get_db
 from app.db.models import PredictionLog
 from app.models.loader import FEATURES, get_model
-from app.monitoring.metrics import PREDICTION_LATENCY, PREDICTIONS_TOTAL
-from app.monitoring.scheduler import run_drift_check
-from app.schemas import LoanApplication, PredictionResponse
 from app.monitoring import scheduler
 from app.monitoring.metrics import (
     PREDICTION_LATENCY,
     PREDICTION_PROBABILITY,
     PREDICTIONS_TOTAL,
 )
+from app.monitoring.scheduler import run_drift_check
+from app.schemas import LoanApplication, PredictionResponse
 
 router = APIRouter()
 
